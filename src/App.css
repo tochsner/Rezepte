@@ -1,0 +1,131 @@
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.recipe-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.recipe-list > li {
+  padding: 16px 0;
+  border-bottom: 1px solid #e5e4e7;
+}
+
+.recipe-list h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.recipe-list p {
+  margin: 4px 0 0;
+  color: #6b6375;
+}
+
+.views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.views button {
+  font: inherit;
+  padding: 6px 14px;
+  border: 1px solid #e5e4e7;
+  border-radius: 6px;
+  background: #fff;
+  color: #08060d;
+  cursor: pointer;
+}
+
+.views button[aria-pressed='true'] {
+  background: #08060d;
+  color: #fff;
+}
+
+.recipe-list summary {
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.recipe-list h3 {
+  margin: 12px 0 4px;
+  font-size: 16px;
+}
+
+section {
+  margin-top: 32px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 16px 0 0;
+  border: 1px solid #e5e4e7;
+  border-radius: 6px;
+}
+
+.filters label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.filters p {
+  width: 100%;
+  margin: 0;
+  font-size: 13px;
+  color: #6b6375;
+}
+
+/* Handy: grössere Tippflächen, lange Wörter umbrechen */
+main {
+  overflow-wrap: break-word;
+}
+
+.views button,
+.filters label,
+.recipe-list summary {
+  min-height: 44px;
+}
+
+.recipe-list summary {
+  padding: 10px 0;
+  box-sizing: border-box;
+}
+
+.filters {
+  min-width: 0;
+}
+
+.filters input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+
+.recipe-list ul,
+.recipe-list ol {
+  padding-left: 22px;
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 16px 16px 32px;
+  }
+
+  h1 {
+    margin: 16px 0;
+    font-size: 28px;
+  }
+
+  .views {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
